@@ -1,13 +1,22 @@
 public class CommitCafe {
 
-    private static String barista = "Nadine"; // STUDENT_TODO_1A: Change name
+<<<<<<< HEAD
+    private static String title = "[Lead Barista]"; // STUDENT_TODO_1B: Add a nickname or title for the barista
+=======
+    private static String barista = "Tommy"; // STUDENT_TODO_1A: Change name
     // STUDENT_TODO_1B: Add a nickname or title for the barista
+>>>>>>> 4ee7007188cab2071684d603260c97a36e4650be
 
     private static int cups = 0;
 
     public static void brew(String drink) {
-        // STUDENT_TODO_2A: Implement - add 1 to cups & print a message
+        cups++;
+<<<<<<< HEAD
+        System.out.println("CoffeeBot brewed " + drink + ". Commit your coffee, not your code before it compiles.");
+=======
+        System.out.println(barista + " just brewed a " + drink);
         // STUDENT_TODO_2B: Add a second brew-related improvement
+>>>>>>> 4ee7007188cab2071684d603260c97a36e4650be
     }
 
     public static void printSummary() {
